@@ -37,7 +37,7 @@
     "feedparser": "^2.2.8",
     "functional-red-black-tree": "^1.0.1",
     "genetic-js": "richardklafter/genetic-js",
-    "html-minifier": "^3.5.2",
+    "html-minifier": "^5.5.0",
     "https-proxy-agent": "^2.0.0",
     "i18next": "^8.4.1",
     "i18next-xhr-backend": "^1.4.2",
